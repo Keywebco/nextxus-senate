@@ -2,7 +2,7 @@
 
 The public page for the Federation Senate: the deliberative body that governs Federation legislation, disputes, and policy. It is for anyone who wants to know what the Senate is, what it stands on, and how it works.
 
-**Live:** https://keywebco.github.io/nextxus-senate/
+**Live:** https://next-xus.net/nextxus-senate/
 
 ## What's on the page
 
@@ -18,4 +18,4 @@ The public page for the Federation Senate: the deliberative body that governs Fe
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
